@@ -8,7 +8,7 @@ Version 0.3.2 · MIT licensed · built for [Claude Code](https://claude.com/clau
 
 > **Upgrading from 0.1.0?** 0.1.0 shipped a `Stop`-hook bug that could loop
 > forever and burn tokens (the counter failed closed and the hook ignored
-> `stop_hook_active`). **Replace `antistall-gate.py` with the 0.1.1 version** (or
+> `stop_hook_active`). **Replace `antistall-gate.py` with the current v0.3.2 version** (or
 > re-run `install.py`). See the [CHANGELOG](CHANGELOG.md).
 
 > **Runtime support — read this honestly.** The gate is built against **Claude
