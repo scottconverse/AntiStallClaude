@@ -2,6 +2,8 @@
 
 # AntiStallClaude
 
+This archived Claude Code hook stopped coding agents from quitting early, and now lives in claude-hook-kit as sprint-gate. [A Fork Commons project](https://forkcommons.org/workshop.html#earlier-tools-kept-for-the-record).
+
 **A harness-enforced gate that stops AI coding agents from quitting early.**
 
 Version 0.3.2 · MIT licensed · built for [Claude Code](https://claude.com/claude-code) & Cowork
